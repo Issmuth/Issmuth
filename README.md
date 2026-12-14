@@ -11,8 +11,8 @@ I'm a software engineer in Addis Ababa who loves building mobile and web apps th
 ## Other things I've built
 
 - **[Tirat](https://github.com/Issmuth/Tirat):** AI voice role-play training for hotel staff (2nd place at the ALX Hospitality Hackathon 2026)
-- **[StockSmart](https://github.com/StockSmart-AI/StockSmart-Mobile):** stock management with restock forecasts for small shops, my final-year project
-- **[Rekebot](https://github.com/Issmuth/rekebot-backend):** the back end of a cafe management app, from orders to stock to sales
+- **[Hululearn](https://hululearn.com):** exam prep for Ethiopian high school students. I built and launched its React Native app, which has grown to 50,000 users
+- **[Simple Shell](https://github.com/Issmuth/simple_shell):** a small UNIX shell in C, written with a teammate at ALX
 
 ## Tools I reach for
 
