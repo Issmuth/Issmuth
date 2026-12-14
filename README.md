@@ -1,6 +1,6 @@
 # Hey, I'm Ismael
 
-I'm a software engineer in Addis Ababa who loves building mobile and web apps that people actually use. Most days you'll find me in React Native, Next.js and, lately, Go.
+I'm a software engineer in Addis Ababa who loves building apps that people actually use. Most days you'll find me in React Native, Next.js and, lately, Go.
 
 ## What I'm working on right now
 
@@ -11,7 +11,7 @@ I'm a software engineer in Addis Ababa who loves building mobile and web apps th
 ## Other things I've built
 
 - **[Tirat](https://github.com/Issmuth/Tirat):** AI voice role-play training for hotel staff (2nd place at the ALX Hospitality Hackathon 2026)
-- **[Hululearn](https://hululearn.com):** exam prep for Ethiopian high school students. I built and launched its React Native app, which has grown to 50,000 users
+- **[Hululearn](https://hululearn.com):** exam prep for Ethiopian high school students. I help build and launch its React Native app, which has now grown to 50,000 users
 - **[Simple Shell](https://github.com/Issmuth/simple_shell):** a small UNIX shell in C, written with a teammate at ALX
 
 ## Tools I reach for
